@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.so
+*.o
+.env*
+*.env
+calibration*.json
+calibration*.tmp
+*.csv
+*.log
+*.ps1
+*.tar.gz
+before-zero-*/
+.venv/
